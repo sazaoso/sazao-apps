@@ -1,0 +1,17 @@
+{
+  "SazaoKeyRemap": {
+    "version": "1.1",
+    "url": "https://github.com/YOUR-NAME/sazao-apps/releases/tag/key-remap-v1.1",
+    "notes": ""
+  },
+  "SazaoMidiLoop": {
+    "version": "1.3",
+    "url": "https://github.com/YOUR-NAME/sazao-apps/releases/tag/midi-loop-v1.3",
+    "notes": ""
+  },
+  "SazaoCursorDrift": {
+    "version": "3.1",
+    "url": "https://github.com/YOUR-NAME/sazao-apps/releases/tag/cursor-drift-v3.1",
+    "notes": ""
+  }
+}
